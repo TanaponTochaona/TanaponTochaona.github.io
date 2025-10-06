@@ -12,9 +12,7 @@
       
     }
 
-.nav-opa{
-  opacity: 0.5;
-}
+
 .navbar-brand img{ 
   height:36px; 
   
@@ -153,7 +151,10 @@
   padding: 0 20px;
   border-bottom: 1px solid #ddd;
 }
-
+.NewTop{
+  float: right;
+  padding: 10px 10px;  
+}
 .topnav p {
   margin: 0 10px 0 0;
 }
