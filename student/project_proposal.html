@@ -10,34 +10,23 @@
 <body>
 
   <!-- Sidebar -->
-  <div class="w3-sidebar w3-bar-block w3-border-right " style="display:none; width:250px; " id="mySidebar">
-    <button onclick="w3_close()" class="w3-bar-item w3-large">Close &times;</button>
-    <a href="student_dashboard.html" class="w3-bar-item w3-button">Dashboard</a>
-    <a href="project_proposal.html" class="w3-bar-item w3-button">เสนอหัวข้อ</a>
-    <a href="student_progress.html" class="w3-bar-item w3-button">รายงานความก้าวหน้า</a>
-  </div>
-
+  
   <!-- Page Content -->
   <div id="main">
-    <div style="background-color: #ff6600;">
-      <div class="w3-container">
-        <span class="w3-button  w3-xlarge" style="background-color: #ff6600; color: white;" onclick="w3_open()">☰</span>
-        <span><a href="index.html"><i class="bi bi-box-arrow-right NewTop w3-large"
-              style="text-decoration: none; color:white"></i></a></span>
-        <span class="w3-meduim NewTop" style="padding-top: 13px; color: white;">ออกจากระบบ </span>
-
-      </div>
-    </div>
+    
     <div class="container my-4">
       <div class="row justify-content-center">
         <div class="col-lg-8 col-md-10">
 
-          <h3 class="text-center label-black mb-4">เสนอหัวข้อ</h3>
+          
 
           <div class="card shadow-sm">
-            <div class="card-body">
+            <div class="card-header" style="background-color: #ff6600; color: white;">
+              <h3 class="text-center label-black mb-4" style="padding-top: 20px; ">เสนอหัวข้อ</h3>
+            </div>
+            <div class="card-body" style="background-color: #e9e6e6;">
 
-              <form action="student_exam_test.html">
+              <form action="student_progress.html">
                 <!-- โครงการ -->
                 <div class="row mb-3">
                   <div class="col">
@@ -114,7 +103,7 @@
                 </div>
 
                 <!-- อาจารย์ -->
-                <div class="mb-3">
+                <!-- <div class="mb-3">
                   <label class="form-label label-orange d-block">เลือกอาจารย์ที่ปรึกษา</label>
                   <div class="mb-2">
                     <span class="num">1</span> อาจารย์ที่ปรึกษาหลัก :
@@ -143,38 +132,10 @@
                       <option>อ.ดร.วัชรชัย คงศิริวัฒนา</option>
                       <option>ผศ.ดร.วันทนี ประจวบศุภกิจ</option>
                       <option>รศ.ดร.ยุพิน สรรพคุณ</option>
-                      <!-- ... -->
+                     
                     </select>
-                  </div>
-                  <div class="mb-2">
-                    <span class="num">2</span> อาจารย์ที่ปรึกษาร่วม :
-                    <select class="form-select d-inline-block w-auto">
-                      <option value="">-- เลือกอาจารย์ --</option>
-                      <option>ผศ.อรบุษป์ วุฒิกมลชัย</option>
-                      <option>ผศ.ดร.บีสุดา ดาวเรือง</option>
-                      <option>ผศ.ดร.ขนิษฐา นามี</option>
-                      <option>อ.ดร.กาญจน ณ ศรีธะ</option>
-                      <option>ผศ.นพดล บูรณ์กุศล</option>
-                      <option>ผศ.จสต.นพเก้า ทองใบ</option>
-                      <option>ผศ.ดร.นิติการ นาคเจือทอง</option>
-                      <option>ผศ.ดร.นัฎฐพันธ์ นาคพงษ์</option>
-                      <option>ผศ.นิมิต ศรีคำทา</option>
-                      <option>อ.ดร.พิทย์พิมล ชูรอด</option>
-                      <option>ผศ.ดร.พาฝัน ดวงไพศาล</option>
-                      <option>อ.ดร.ประดิษฐ์ พิทักษ์เสถียรกุล</option>
-                      <option>ผศ.พีระศักดิ์ เสรีกุล</option>
-                      <option>ผศ.สมชัย เชียงพงศ์พันธุ์</option>
-                      <option>ผศ.ดร.สุปีติ กุลจันทร์</option>
-                      <option>ผศ.สิวาลัย จินเจือ</option>
-                      <option>ผศ.ดร.สุพาภรณ์ ซิ้มเจริญ</option>
-                      <option>ผศ.ดร.ศรายุทธ ธเนศสกุลวัฒนา</option>
-                      <option>อ.ดร.ศิรินทรา แว่วศรี</option>
-                      <option>อ.ดร.วัชรชัย คงศิริวัฒนา</option>
-                      <option>ผศ.ดร.วันทนี ประจวบศุภกิจ</option>
-                      <option>รศ.ดร.ยุพิน สรรพคุณ</option>
-                      <!-- ... -->
-                    </select>
-                  </div>
+                  </div> -->
+                  
                   
                 </div>
 

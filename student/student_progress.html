@@ -1,100 +1,128 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>รายงานความก้าวหน้าโครงงาน</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
 </head>
-<body class="bac-color">
-
-  <div class="content">
-
-    <!-- Sidebar -->
-    <div class="sidenavbar">
-      <h5>เมนู</h5>
-      <ul>
-        <li><a href="student_dashboard.html" >Dashboard</a></li>
-         <li><a href="project_proposal.html">เสนอหัวข้อ</a></li>
-        <li><a href="student_progress.html" >รายงานความก้าวหน้า</a></li>
-        
-      </ul>
-    </div>
-
-    <!-- Topnav -->
-    <div class="topnav">
-      <p>นักเรียน: Pop</p>
-      <i class="bi bi-box-arrow-right text-orange"></i>
-    </div>
-
-    <!-- Main Content -->
-    <div class="maincontent">
-      <h3 class="text-orange mb-3">📖 รายงานความก้าวหน้าโครงงาน</h3>
-
-      <!-- รอบที่ 1 -->
-      <div class="card mb-3">
-        <div class="card-header label-orange">
-          ครั้งที่ 1 | 01 ต.ค. 2568 | ความคืบหน้า: 20%
-        </div>
-        <div class="card-body">
-          <!-- คอมเมนต์หลายคน -->
-          <div class="mb-2">
-            <strong>อ.ที่ปรึกษา:</strong>
-            <p>หัวข้อดี แต่ยังต้องปรับโครงสร้างบทที่ 1</p>
-          </div>
-          <div class="mb-2">
-            <strong>อ.ประจำวิชา:</strong>
-            <p>ควรอธิบายวัตถุประสงค์ให้ชัดเจนขึ้น</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- รอบที่ 2 -->
-      <div class="card mb-3">
-        <div class="card-header label-orange">
-          ครั้งที่ 2 | 08 ต.ค. 2568 | ความคืบหน้า: 40%
-        </div>
-        <div class="card-body">
-          <div class="mb-2">
-            <strong>อ.ที่ปรึกษา:</strong>
-            <p>บทที่ 2 ดีขึ้นแล้ว แต่ยังขาดเอกสารอ้างอิง</p>
-          </div>
-          <div class="mb-2">
-            <strong>อ.ประจำวิชา:</strong>
-            <p>การเขียนเริ่มดีขึ้น แต่ยังมีปัญหาด้านรูปแบบอ้างอิง</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- ส่งรายงานใหม่ -->
-      <!-- <h5 class="text-orange mt-4">✍️ ส่งรายงานความก้าวหน้าใหม่</h5>
-      <form>
-        <div class="mb-3">
-          <textarea class="form-control" rows="3" placeholder="เขียนรายละเอียดความคืบหน้า..."></textarea>
-        </div>
-        <div class="mb-3">
-          <input type="file" class="form-control">
-        </div>
-        <button type="submit" class="btn btn-orange">ส่งรายงาน</button>
-      </form> -->
-
-      <!-- Progress Bar -->
-      <h5 class="text-orange mt-4">📊 ความคืบหน้าโครงงาน</h5>
-      <div class="progress mb-3">
-        <div class="progress-bar progress-bar-striped bg-warning" style="width: 40%;">
-          40%
-        </div>
-      </div>
-
-      <!-- ปุ่มยื่นสอบ -->
-     <a href="student_final_exam_upload.html" class="btn btn-secondary w-100 " tabindex="-1" aria-disabled="true">
-  เมื่อครบ 100% จะสามารถยื่นสอบจบได้
-</a>
-
+<body>
+<!-- Sidebar -->
+<div class="w3-sidebar w3-bar-block w3-border-right " style="display:none; width:250px; " id="mySidebar">
+  <button onclick="w3_close()" class="w3-bar-item w3-large">Close &times;</button>
+  <a href="student_dashboard.html" class="w3-bar-item w3-button">Dashboard</a>
+  <a href="student_progress.html" class="w3-bar-item w3-button">รายงานความก้าวหน้า</a>
+</div>
+<!-- Topnav -->
+<div id="main">
+  <div style="background-color: #ff6600;">
+    <div class="w3-container">
+      <span class="w3-button  w3-xlarge" style="background-color: #ff6600; color: white;" onclick="w3_open()">☰</span>
+      <span><a href="../index.html"><i class="bi bi-box-arrow-right NewTop w3-large"
+            style="text-decoration: none; color:white"></i></a></span>
+      <span class="w3-meduim NewTop" style="padding-top: 13px; color: white;">ออกจากระบบ </span>
     </div>
   </div>
 
+
+  <!-- Main Content -->
+<div style="margin: 25px ;">
+  <h3 class="text-orange mb-3"> รายงานความก้าวหน้าโครงงาน</h3>
+
+  <!-- รอบที่ 1 -->
+  <div class="card mb-3">
+    <div class="card-header label-orange">
+      สัปดาห์ที่ 1 | 01 ต.ค. 2568 | ความคืบหน้า: 20%
+    </div>
+    <div class="card-body">
+      <!-- คอมเมนต์หลายคน -->
+      <div class="mb-2">
+        <strong>อ.ที่ปรึกษา:</strong>
+        <p>หัวข้อดี แต่ยังต้องปรับโครงสร้างบทที่ 1</p>
+      </div>
+      <div class="mb-2">
+        <strong>อ.ประจำวิชา:</strong>
+        <p>ควรอธิบายวัตถุประสงค์ให้ชัดเจนขึ้น</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- รอบที่ 2 -->
+  <div class="card mb-3">
+    <div class="card-header label-orange">
+      สัปดาหที่ 2 | 08 ต.ค. 2568 | ความคืบหน้า: 40%
+    </div>
+    <div class="card-body">
+      <div class="mb-2">
+        <strong>อ.ที่ปรึกษา:</strong>
+        <p>บทที่ 2 ดีขึ้นแล้ว แต่ยังขาดเอกสารอ้างอิง</p>
+      </div>
+      <div class="mb-2">
+        <strong>อ.ประจำวิชา:</strong>
+        <p>การเขียนเริ่มดีขึ้น แต่ยังมีปัญหาด้านรูปแบบอ้างอิง</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ส่งรายงานใหม่ -->
+  <h5 class="text-orange mt-4"> ส่งรายงานความก้าวหน้าใหม่</h5>
+  <form>
+    <div class="mb-3">
+      <textarea class="form-control" rows="3" placeholder="เขียนรายละเอียดความคืบหน้า..."></textarea>
+    </div>
+    <div class="mb-3">
+      <input type="file" class="form-control">
+    </div>
+    <button type="submit" class="btn btn-orange">ส่งรายงาน</button>
+  </form>
+
+  <!-- Progress Bar -->
+  <h5 class="text-orange mt-4">📊 ความคืบหน้าโครงงาน</h5>
+  <div class="progress mb-3">
+    <div class="progress-bar progress-bar-striped bg-warning" style="width: 40%;">
+      40%
+    </div>
+  </div>
+
+  <!-- ปุ่มยื่นสอบ -->
+  <a href="student_final_exam_upload.html" class="btn btn-secondary w-100 " tabindex="-1" aria-disabled="true">
+    เมื่อครบ 100% จะสามารถยื่นสอบจบได้
+  </a>
+</div>
+</div>
+<script>
+    function w3_open() {
+      document.getElementById("mySidebar").style.display = "block";
+      // Push content on desktop
+      if (window.innerWidth > 600) {
+        document.getElementById("main").style.marginLeft = "250px";
+      }
+    }
+    function w3_close() {
+      document.getElementById("mySidebar").style.display = "none";
+      document.getElementById("main").style.marginLeft = "0";
+    }
+  </script>
+
+  <style>
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+      #mySidebar {
+        width: 100% !important;
+        /* มือถือ/แท็บเล็ตเต็มจอ */
+      }
+
+      #main {
+        margin-left: 0 !important;
+        /* ไม่ดัน content */
+      }
+    }
+  </style>
+
 </body>
+
 </html>

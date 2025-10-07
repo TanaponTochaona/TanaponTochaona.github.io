@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>แบบฟอร์มยื่นโปรเจกต์ (โทน KMUTNB)</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 (CSS only) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand: #b91c1c; /* red-700 */
+      --brand-2: #f97316; /* orange-500 */
+      --card-bg: rgba(255, 255, 255, 0.9);
+      --card-border: rgba(255,255,255,0.6);
+      --text: #0f172a; /* slate-900 */
+      --muted: #475569; /* slate-600 */
+    }
+
+    html, body { height: 100%; }
+    body {
+      font-family: "Bai Jamjuree", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Noto Sans Thai", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(1000px 600px at 0% 0%, rgba(185,28,28,0.2), transparent 60%),
+        radial-gradient(1000px 600px at 100% 10%, rgba(249,115,22,0.2), transparent 60%),
+        linear-gradient(150deg, #fff7ed 0%, #fef2f2 35%, #fff7ed 100%);
+      background-attachment: fixed;
+    }
+
+    .page-wrap { min-height: 100%; display: grid; place-items: center; padding: 32px 16px; }
+
+    .form-card {
+      width: min(100%, 980px);
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(2, 6, 23, 0.1);
+      overflow: hidden;
+    }
+
+    .card-head {
+      padding: 28px 28px 12px;
+      background: linear-gradient(90deg, rgba(185,28,28,0.15), rgba(249,115,22,0.15));
+      border-bottom: 1px solid var(--card-border);
+    }
+    .chip {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: white; border: 1px solid var(--card-border);
+      border-radius: 999px; padding: 6px 12px; font-weight: 600; color: var(--muted);
+    }
+    .chip i { color: var(--brand); }
+
+    .card-body { padding: 24px; }
+
+    .section-title { font-size: 1.05rem; font-weight: 700; color: var(--brand); margin: 8px 0 16px; letter-spacing: .3px; }
+
+    .section-box {
+      border: 1px dashed rgba(2,6,23,0.12);
+      border-radius: 14px;
+      padding: 18px;
+      background: rgba(255,255,255,0.6);
+      margin-bottom: 18px;
+    }
+
+    .req::after { content: "*"; color: #ef4444; margin-left: 4px; }
+
+    .form-label { font-weight: 600; color: #0f172a; }
+    .form-text { color: #64748b; }
+
+    .hint-badge {
+      font-size: .8rem; color: #b91c1c; background: #fee2e2; border: 1px solid #fecaca;
+      border-radius: 8px; padding: 4px 8px; display: inline-flex; gap: 6px; align-items: center;
+    }
+
+    .btn-brand { background: linear-gradient(90deg, var(--brand), var(--brand-2)); border: 0; }
+    .btn-brand:hover { filter: brightness(0.95); }
+
+    .btn-soft { background: #ffe4e6; color: #7f1d1d; border: 0; }
+    .btn-soft:hover { background: #fecdd3; }
+
+    .divider { height: 1px; background: rgba(2,6,23,0.08); margin: 6px 0 18px; }
+
+    details summary { cursor: pointer; font-weight: 600; color: var(--brand); }
+    details .inner { padding-top: 12px; }
+
+    @media (max-width: 576px) {
+      .card-body { padding: 18px; }
+      .card-head { padding: 22px 18px 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-wrap">
+
+    <form class="form-card" action="#" method="post" enctype="multipart/form-data">
+      <!-- Header -->
+      <div class="card-head">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+          <div>
+            <div class="chip"><i class="bi bi-file-earmark-text"></i> ใบยื่นโปรเจกต์</div>
+            <h1 class="h4 mt-3 mb-1">แบบฟอร์มยื่นโครงงานนักศึกษา</h1>
+            <p class="text-secondary mb-0">กรอกข้อมูลให้ครบถ้วน ตามหัวข้อด้านล่าง — ไม่มีแถบนำทาง (Navbar) เพื่อความโฟกัสในการกรอก</p>
+          </div>
+          <span class="hint-badge"><i class="bi bi-shield-check"></i>ใช้เพียง HTML5 + Bootstrap (ไม่ใช้ JS)</span>
+        </div>
+      </div>
+
+      <div class="card-body">
+        <!-- Section: ข้อมูลทั่วไป -->
+        <div class="section-title">ส่วนที่ 1 — ข้อมูลทั่วไปของโครงงาน</div>
+        <div class="section-box">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label req" for="title_th">ชื่อโครงงาน (ภาษาไทย)</label>
+              <input id="title_th" name="title_th" type="text" class="form-control" placeholder="เช่น ระบบบริหารจัดการโครงงานนักศึกษา" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="title_en">Project Title (English)</label>
+              <input id="title_en" name="title_en" type="text" class="form-control" placeholder="e.g., Student Project Management System">
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label req" for="category">หมวดหมู่</label>
+              <select id="category" name="category" class="form-select" required>
+                <option value="" selected disabled>— เลือกหมวดหมู่ —</option>
+                <option>เว็บไซต์ / Web App</option>
+                <option>แอปมือถือ</option>
+                <option>Data / AI / ML</option>
+                <option>IoT / Embedded</option>
+                <option>ระบบเครือข่าย</option>
+                <option>งานวิจัย / วิเคราะห์ข้อมูล</option>
+                <option>อื่น ๆ</option>
+              </select>
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label req" for="level">ระดับโครงงาน</label>
+              <select id="level" name="level" class="form-select" required>
+                <option value="" selected disabled>— เลือกระดับ —</option>
+                <option>ปวช.</option>
+                <option>ปวส.</option>
+                <option>ปริญญาตรี</option>
+              </select>
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label req" for="year">ปีการศึกษา (พ.ศ.)</label>
+              <input id="year" name="year" type="number" inputmode="numeric" class="form-control" placeholder="เช่น 2568" min="2560" max="2600" required>
+              <div class="form-text">ตัวอย่าง: 2568</div>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label req" for="term">ภาคเรียน</label>
+              <select id="term" name="term" class="form-select" required>
+                <option value="" selected disabled>— เลือกภาคเรียน —</option>
+                <option>ภาคเรียนที่ 1</option>
+                <option>ภาคเรียนที่ 2</option>
+                <option>ภาคฤดูร้อน</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label req" for="advisor">อาจารย์ที่ปรึกษา</label>
+              <select id="advisor" name="advisor" class="form-select" required>
+                <option value="" selected disabled>— เลือกอาจารย์ —</option>
+                <option>ผศ.อรบุษป์ วุฒิกมลชัย</option>
+                <option>ผศ.ดร.บีสุดา ดาวเรือง</option>
+                <option>ผศ.ดร.ขนิษฐา นามี</option>
+                <option>อ.ดร.พิทย์พิมล ชูรอด</option>
+                <option>ผศ.พีระศักดิ์ เสรี</option>
+                <option>ผศ.นิมิต ศรีคำทา</option>
+                <option>ผศ.ดร.พาฝัน ดวงไพศาล</option>
+                <option>อ.ดร.ประดิษฐ์ พิทักษ์เสถียรกุล</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section: ทีมโครงการ -->
+        <div class="section-title">ส่วนที่ 2 — ทีมโครงงาน</div>
+        <div class="section-box">
+          <div class="row g-3">
+            <div class="col-12">
+              <label class="form-label req">สมาชิกหลักอย่างน้อย 1 คน</label>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label req" for="m1_name">สมาชิก 1 — ชื่อ-นามสกุล</label>
+              <input id="m1_name" name="m1_name" type="text" class="form-control" placeholder="ชื่อจริง นามสกุล" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label req" for="m1_id">รหัสนักศึกษา</label>
+              <input id="m1_id" name="m1_id" type="text" class="form-control" placeholder="เลขนักศึกษา" pattern="\d{8,12}" required>
+              <div class="form-text">กรอกเป็นตัวเลข 8–12 หลัก</div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <details>
+            <summary>เพิ่มสมาชิกเพิ่มเติม (ตัวเลือก)</summary>
+            <div class="inner">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="m2_name">สมาชิก 2 — ชื่อ-นามสกุล</label>
+                  <input id="m2_name" name="m2_name" type="text" class="form-control" placeholder="ชื่อจริง นามสกุล">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="m2_id">รหัสนักศึกษา</label>
+                  <input id="m2_id" name="m2_id" type="text" class="form-control" placeholder="เลขนักศึกษา" pattern="\d{8,12}">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="m3_name">สมาชิก 3 — ชื่อ-นามสกุล</label>
+                  <input id="m3_name" name="m3_name" type="text" class="form-control" placeholder="ชื่อจริง นามสกุล">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="m3_id">รหัสนักศึกษา</label>
+                  <input id="m3_id" name="m3_id" type="text" class="form-control" placeholder="เลขนักศึกษา" pattern="\d{8,12}">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="m4_name">สมาชิก 4 — ชื่อ-นามสกุล</label>
+                  <input id="m4_name" name="m4_name" type="text" class="form-control" placeholder="ชื่อจริง นามสกุล">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="m4_id">รหัสนักศึกษา</label>
+                  <input id="m4_id" name="m4_id" type="text" class="form-control" placeholder="เลขนักศึกษา" pattern="\d{8,12}">
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- Section: เนื้อหาโครงงาน -->
+        <div class="section-title">ส่วนที่ 3 — รายละเอียดโครงงาน</div>
+        <div class="section-box">
+          <div class="row g-3">
+            <div class="col-12">
+              <label class="form-label req" for="abstract">คำอธิบายย่อ (Abstract)</label>
+              <textarea id="abstract" name="abstract" class="form-control" rows="4" placeholder="อธิบายภาพรวมของปัญหา แนวทางแก้ไข และผลลัพธ์ที่คาดหวัง" required></textarea>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="objectives">วัตถุประสงค์</label>
+              <textarea id="objectives" name="objectives" class="form-control" rows="3" placeholder="ระบุเป็นข้อ ๆ"></textarea>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="scope">ขอบเขตงาน (Scope)</label>
+              <textarea id="scope" name="scope" class="form-control" rows="3" placeholder="ฟีเจอร์หลักและสิ่งที่อยู่นอกขอบเขต"></textarea>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="tech">เครื่องมือ/เทคโนโลยี</label>
+              <input id="tech" name="tech" type="text" class="form-control" placeholder="เช่น PHP, MySQL, Bootstrap, Python, IoT, ML">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="links">ลิงก์ที่เกี่ยวข้อง (GitHub/Drive/Prototype)</label>
+              <input id="links" name="links" type="url" class="form-control" placeholder="https://">
+            </div>
+          </div>
+        </div>
+
+        <!-- Section: เอกสารแนบ -->
+        <div class="section-title">ส่วนที่ 4 — เอกสารแนบ</div>
+        <div class="section-box">
+          <div class="row g-3">
+            <div class="col-md-7">
+              <label class="form-label req" for="proposal">ไฟล์ข้อเสนอโครงงาน (PDF)</label>
+              <input id="proposal" name="proposal" type="file" class="form-control" accept=".pdf" required>
+              <div class="form-text">อัปโหลดเป็น .pdf เท่านั้น</div>
+            </div>
+            <div class="col-md-5">
+              <label class="form-label" for="attachments">ไฟล์อื่น ๆ (ถ้ามี)</label>
+              <input id="attachments" name="attachments" type="file" class="form-control" accept=".pdf,.doc,.docx,.zip" multiple>
+              <div class="form-text">รองรับ .pdf .doc .docx .zip</div>
+            </div>
+            <div class="col-12">
+              <div class="form-check mt-2">
+                <input class="form-check-input" type="checkbox" id="confirm" name="confirm" required>
+                <label class="form-check-label req" for="confirm">ข้าพเจ้ายืนยันว่าข้อมูลข้างต้นถูกต้องครบถ้วน</label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="d-flex gap-2 justify-content-end mt-3">
+          <button type="reset" class="btn btn-soft"><i class="bi bi-arrow-counterclockwise"></i> ล้างฟอร์ม</button>
+          <button type="submit" name="action" value="draft" class="btn btn-outline-secondary"><i class="bi bi-journal-text"></i> บันทึกแบบร่าง</button>
+          <button type="submit" name="action" value="submit" class="btn btn-brand text-white"><i class="bi bi-send"></i> ส่งแบบฟอร์ม</button>
+        </div>
+      </div>
+    </form>
+
+  </main>
+</body>
+</html>
