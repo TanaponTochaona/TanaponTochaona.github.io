@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ตรวจสอบโครงงาน</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="w3-sidebar w3-bar-block w3-border-right" id="mySidebar" style="display:none; width:250px;">
+    <button onclick="w3_close()" class="w3-bar-item w3-large">Close &times;</button>
+    <a href="teacher_dashboard.html" class="w3-bar-item w3-button">Dashboard</a>
+    <a href="#" class="w3-bar-item w3-button">ตรวจสอบหัวข้อโครงงาน</a>
+    <a href="teacher_progress_review.html" class="w3-bar-item w3-button">รายงานความก้าวหน้า นศ.</a>
+  </div>
+
+ 
+    <!-- <div class="topnav bac-color"> -->
+      <div class="container-fluid d-flex justify-content-between align-items-center " style="background-color: #ff6600;">
+        <span class="w3-button w3-xlarge text-white" style="background-color: #ff6600;" onclick="w3_open()">☰</span>
+        <div class="d-flex align-items-center">
+          <a href="../index.html" class="text-white me-2"><i class="bi bi-box-arrow-right NewTop"></i></a>
+          <span class="text-white NewTop">ออกจากระบบ</span>
+        </div>
+      </div>
+   
+    <div id="main">
+    <div class="ms-5 mt-3">
+      <h3 class="text-orange mb-4">รายชื่อโครงงาน</h3>
+
+      <div class="table-responsive me-5">
+  <table class="table table-hover align-middle shadow-sm ">
+    <thead class="text-white" style="background-color:#ff6600;">
+      <tr>
+        <th scope="col" class="text-center">ลำดับ</th>
+        <th scope="col">ชื่อโครงงาน</th>
+        <th scope="col" class="text-center"></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row" class="text-center">1</th>
+        <td><a href="#" data-bs-toggle="modal" data-bs-target="#project1Modal"
+             style="text-decoration: none; color: black;">ระบบจัดการการบ้านออนไลน์</a></td>
+        <td class="text-center">
+          <button class="btn btn-success btn-sm me-1">
+            <i class="bi bi-check-circle"></i> ผ่าน
+          </button>
+          <button class="btn btn-warning btn-sm me-1 text-dark" 
+        data-bs-toggle="modal" data-bs-target="#feedbackModal">
+            <i class="bi bi-pencil-square"></i> ผ่านแต่ยังต้องแก้ไข
+          </button>
+          <button class="btn btn-danger btn-sm">
+            <i class="bi bi-x-circle"></i> ไม่ผ่าน
+          </button>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row" class="text-center">2</th>
+        <td><a href="#" style="text-decoration: none; color: black;">แอปพลิเคชันช่วยจำคำศัพท์ภาษาอังกฤษ</a></td>
+        <td class="text-center">
+          <button class="btn btn-success btn-sm me-1">
+            <i class="bi bi-check-circle"></i> ผ่าน
+          </button>
+          <button class="btn btn-warning btn-sm me-1 text-dark">
+            <i class="bi bi-pencil-square"></i> ผ่านแต่ยังต้องแก้ไข
+          </button>
+          <button class="btn btn-danger btn-sm">
+            <i class="bi bi-x-circle"></i> ไม่ผ่าน
+          </button>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row" class="text-center">3</th>
+        <td><a href="#" style="text-decoration: none; color: black;">ระบบติดตามพัสดุสำหรับร้านค้าออนไลน์</a></td>
+        <td class="text-center">
+          <button class="btn btn-success btn-sm me-1" >
+            <i class="bi bi-check-circle"></i> ผ่าน
+          </button>
+          <button class="btn btn-warning btn-sm me-1 text-dark" >
+            <i class="bi bi-pencil-square"></i> ผ่านแต่ยังต้องแก้ไข
+          </button>
+          <button class="btn btn-danger btn-sm" >
+            <i class="bi bi-x-circle"></i> ไม่ผ่าน
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+    </div>
+  </div>
+<div class="modal fade" id="project1Modal" tabindex="-1" aria-labelledby="project1Label" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content border-orange">
+      <div class="modal-header" style="background-color:#ff6600; color:white;">
+        <h5 class="modal-title" id="project1Label">รายละเอียดโครงงาน</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="ปิด"></button>
+      </div>
+      <div class="modal-body">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-orange">ระบบจัดการการบ้านออนไลน์</h5>
+            
+            <p class="card-text">
+              <a style="font-weight: bold;">ที่มาและความสำคัญ : </a><br>
+              ในปัจจุบันการเรียนการสอนจำนวนมากมีการใช้เทคโนโลยีดิจิทัลเข้ามาช่วยเพิ่มประสิทธิภาพ 
+              แต่การส่งงานหรือการบ้านของนักเรียนและอาจารย์ยังคงมีปัญหา เช่น การส่งงานล่าช้า การตรวจงานลำบาก 
+              หรือการสูญหายของข้อมูลเอกสาร จึงเกิดแนวคิดในการพัฒนา ระบบจัดการการบ้านออนไลน์ เพื่อให้ทั้งอาจารย์และนักเรียนสามารถส่ง 
+              ตรวจ และติดตามสถานะของการบ้านได้สะดวกและรวดเร็วผ่านระบบเว็บไซต์<br><br>
+            <a style="font-weight: bold;">วัตถุประสงค์ : </a><br>
+            1.เพื่อพัฒนาระบบจัดการการบ้านออนไลน์ที่สามารถส่ง ตรวจ และแสดงผลการประเมินได้แบบเรียลไทม์<br>
+            2.เพื่ออำนวยความสะดวกในการสื่อสารระหว่างอาจารย์และนักเรียน<br>
+            3.เพื่อเพิ่มประสิทธิภาพและลดความซ้ำซ้อนในการจัดเก็บข้อมูลการบ้าน<br><br>
+            <a style="font-weight: bold;">ขอบเขต:</a><br>
+            ระบบนี้จะพัฒนาในรูปแบบเว็บไซต์ โดยมีฟังก์ชันหลัก เช่น<br>
+            - นักเรียนสามารถส่งการบ้านออนไลน์แนบไฟล์ได้<br>
+            - อาจารย์สามารถตรวจให้คะแนนและแสดงความคิดเห็นได้<br>
+            - ระบบสามารถแจ้งเตือนงานที่ครบกำหนด<br>
+            - มีฐานข้อมูลจัดเก็บข้อมูลนักเรียน วิชา และงานที่ส่ง<br>
+            - ขอบเขตการใช้งานจำกัดภายในสถาบันการศึกษา (เช่น มหาวิทยาลัยหรือโรงเรียน) <br><br>
+            <a style="font-weight: bold;">วิธีการดำเนินงาน : </a><br>
+            1.ศึกษาความต้องการของผู้ใช้ (นักเรียนและอาจารย์) <br>
+            2.ออกแบบระบบและฐานข้อมูล <br>
+            3.พัฒนาเว็บไซต์ด้วยภาษาโปรแกรม เช่น PHP, HTML, CSS, JavaScript และ MySQL<br>
+            4.ทดสอบการทำงานของระบบ<br>
+            5.สรุปผลและจัดทำรายงานโครงการ<br><br>
+            <a style="font-weight: bold;">ประโยชน์ที่คาดว่าจะได้รับ: : </a><br>
+            1.เพิ่มความสะดวกในการส่งและตรวจการบ้านระหว่างนักเรียนและอาจารย์<br>
+            2.ลดการใช้กระดาษและเวลาในการจัดการเอกสาร<br>
+            3.เพิ่มประสิทธิภาพในการติดตามงานและประเมินผลการเรียนรู้<br>
+            4.เป็นแนวทางในการพัฒนาระบบการเรียนการสอนออนไลน์ในอนาคต<br>
+            </p>
+              <ul>
+              <li><b>สมาชิก:</b> นาย ธนพล โตชาวนา, นาย อาณัฐ อรรถวิเวก,นาย กณวรรธน์ เดชแสง</li>
+              <li><b>อาจารย์ที่ปรึกษา:</b> อ.นิติการ นาคเจือทอง</li>
+              <li><b>สถานะ:</b> รอตรวจสอบ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">ปิด</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="feedbackModal" tabindex="-1" aria-labelledby="feedbackLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content border-warning">
+      <div class="modal-header" style="background-color:#ffc107; color:black;">
+        <h5 class="modal-title" id="feedbackLabel"><i class="bi bi-pencil-square"></i> ส่งข้อเสนอแนะการแก้ไข</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="ปิด"></button>
+      </div>
+      <div class="modal-body">
+        <form id="feedbackForm">
+          <div class="mb-3">
+            <label for="projectName" class="form-label fw-bold">ชื่อโครงงาน</label>
+            <input type="text" class="form-control" id="projectName" value="ระบบจัดการการบ้านออนไลน์" readonly>
+          </div>
+          <div class="mb-3">
+            <label for="feedbackText" class="form-label fw-bold">สิ่งที่ต้องแก้ไข</label>
+            <textarea class="form-control" id="feedbackText" rows="5" placeholder="กรอกรายละเอียดสิ่งที่ต้องแก้ไข..."></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">ยกเลิก</button>
+        <button type="button" class="btn btn-warning text-dark" data-bs-dismiss="modal">ส่งข้อเสนอแนะ</button>
+      </div>
+    </div>
+  </div>
+</div>
+  <script>
+    function w3_open() {
+      document.getElementById("mySidebar").style.display = "block";
+      if (window.innerWidth > 600) {
+        document.getElementById("main").style.marginLeft = "250px";
+      }
+    }
+    function w3_close() {
+      document.getElementById("mySidebar").style.display = "none";
+      document.getElementById("main").style.marginLeft = "0";
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
