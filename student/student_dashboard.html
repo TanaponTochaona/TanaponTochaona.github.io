@@ -1,30 +1,32 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dashboard นักเรียน</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel="stylesheet" href="../css/style.css">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 
 </head>
+
 <body>
-  
 
 
-  
 
-    <!-- Sidebar -->
-    <div class="w3-sidebar w3-bar-block w3-border-right " style="display:none; width:250px; " id="mySidebar">
+
+
+  <!-- Sidebar -->
+  <div class="w3-sidebar w3-bar-block w3-border-right " style="display:none; width:250px; " id="mySidebar">
     <button onclick="w3_close()" class="w3-bar-item w3-large">Close &times;</button>
     <a href="student_dashboard.html" class="w3-bar-item w3-button">Dashboard</a>
     <a href="student_progress.html" class="w3-bar-item w3-button">รายงานความก้าวหน้า</a>
   </div>
-    <!-- Topnav -->
-    <div id="main">
+  <!-- Topnav -->
+  <div id="main">
     <div style="background-color: #ff6600;">
       <div class="w3-container">
         <span class="w3-button  w3-xlarge" style="background-color: #ff6600; color: white;" onclick="w3_open()">☰</span>
@@ -35,9 +37,12 @@
     </div>
 
     <!-- Main Content -->
-     <div style="margin: 25px ;">
-      <h3 class="text-orange mb-4"> Dashboard</h3>
-
+    <div style="margin: 25px ;">
+      <!-- <h3 class="text-orange mb-4"> Dashboard</h3> -->
+      <div class="d-flex align-items-center p-2 mb-4 ">
+        <span class="text-orange me-2 fw-bold fs-3">Dashboard</span>
+        <span class="border-start ps-2 fs-5 pt-1 border-2 border-black">โครงงาน : เนื้อหมูฮาลาล</span>
+      </div>
       <!-- แสดงสรุปสถานะ -->
       <div class="row g-3">
         <div class="col-md-4">
@@ -49,7 +54,7 @@
         <div class="col-md-4">
           <div class="card text-center p-3 member-box">
             <h5 class="text-orange">ความก้าวหน้า</h5>
-            <p>ส่งรายงานแล้ว 2 ครั้ง</p>
+            <p>ส่งรายงานแล้ว 4 ครั้ง</p>
           </div>
         </div>
         <div class="col-md-4">
@@ -104,6 +109,7 @@
       }
     }
   </style>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
