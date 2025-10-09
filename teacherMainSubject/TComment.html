@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ให้ความคิดเห็นโครงงาน</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    /* ----- Custom Stylesheet ----- */
+
+    body {
+      background-color: #f4f7f6; /* สีพื้นหลังเทาอ่อน */
+    }
+
+    .maincontent {
+      background-color: #ffffff;
+      max-width: 800px; /* จำกัดความกว้างเพื่อให้ฟอร์มไม่ยาวเกินไป */
+      margin: 2rem auto; /* จัดให้อยู่กึ่งกลางและมีระยะห่าง */
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .text-orange {
+      color: #ff6600; /* สีส้มหลัก */
+      font-weight: 600;
+    }
+    
+    /* --- Form Styles --- */
+    .form-control:focus {
+        border-color: #ffb88c;
+        box-shadow: 0 0 0 0.25rem rgba(255, 102, 0, 0.25);
+    }
+
+    /* --- Button Styles --- */
+    .btn-custom-orange {
+        background-color: #ff6600;
+        color: white;
+        border: 1px solid #ff6600;
+        padding: 10px 24px;
+        font-weight: 500;
+    }
+    .btn-custom-orange:hover {
+        background-color: #e65c00;
+        border-color: #e65c00;
+        color: white;
+    }
+    
+    /* --- New Button Style for Back Button --- */
+    .btn-custom-outline {
+        background-color: transparent;
+        color: #ff6600;
+        border: 1px solid #ff6600;
+        padding: 10px 24px;
+        font-weight: 500;
+    }
+    .btn-custom-outline:hover {
+        background-color: #ff6600;
+        color: white;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="maincontent">
+
+    <h3 class="text-orange mb-4"> ให้ความคิดเห็นโครงงาน</h3>
+
+    <form>
+      <div class="mb-3">
+        <label for="projectComment" class="form-label">ความคิดเห็น</label>
+        <textarea class="form-control" id="projectComment" rows="6" placeholder="พิมพ์ความคิดเห็น ข้อเสนอแนะ หรือสิ่งที่ต้องแก้ไขที่นี่..."></textarea>
+      </div>
+
+      <div>
+        <a href="teacher_dashboard.html" class="btn btn-custom-outline me-2">
+            <i class="bi bi-arrow-left"></i> ย้อนกลับ
+        </a>
+        <button type="submit" class="btn btn-custom-orange">
+          <i class="bi bi-send"></i> บันทึกความคิดเห็น
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

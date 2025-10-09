@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="th">
 <head>
   <meta charset="UTF-8">
@@ -24,42 +24,45 @@
 <body>
 
   <!-- Sidebar -->
-  <div class="w3-sidebar w3-bar-block w3-border-right " style="display:none; width:250px; " id="mySidebar">
-    <button onclick="w3_close()" class="w3-bar-item w3-large">Close &times;</button>
-    <a href="teacher_dashboard.html" class="w3-bar-item w3-button">Dashboard</a>
-    <a href="Check_header.html" class="w3-bar-item w3-button">หน้าตรวจสอบเสนอหัวข้อ</a>
-    <a href="Check_progress_Project.html" class="w3-bar-item w3-button">ตรวจสอบรายงานความก้าวหน้า</a>
-  </div>
+  
 
   <!-- Main -->
   <div id="main">
     <!-- Top Navbar -->
     <div style="background-color: #ff6600;">
       <div class="w3-container">
-        <span class="w3-button  w3-xlarge" style="background-color: #ff6600; color: white;" onclick="w3_open()">☰</span>
+       
         <span class="w3-meduim NewTop" style="padding-top: 13px; color: white;">ออกจากระบบ </span>
         <span><a href="../index.html"><i class="bi bi-box-arrow-right NewTop w3-large"
               style="text-decoration: none; color:white"></i></a></span>
       </div>
     </div>
+ <div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 text-center">
+      <div class="card-wrapper p-4">
 
+        <!-- ปุ่ม 1 -->
+        <a href="Check_header.html" 
+           class="btn btn-lg w-100 mb-3 custom-btn-orange shadow">
+          <i class="bi bi-file-earmark-check"></i> ตรวจสอบการยื่นหัวข้อ
+        </a>
 
-    <!-- เพิ่ม 2 ปุ่ม-->
+        <!-- ปุ่ม 2 -->
+        <a href="Check_Ending_project.html" 
+           class="btn btn-lg w-100 custom-btn-dark shadow">
+          <i class="bi bi-speedometer2"></i> ตรวจสอบการยื่นสอบจบ
+        </a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
     </div>  
 
-<!-- Script -->
-  <script>
-    function w3_open() {
-      document.getElementById("mySidebar").style.display = "block";
-      if (window.innerWidth > 600) {
-        document.getElementById("main").style.marginLeft = "250px";
-      }
-    }
-    function w3_close() {
-      document.getElementById("mySidebar").style.display = "none";
-      document.getElementById("main").style.marginLeft = "0";
-    }
-  </script>
+
+ 
 <style>
     /* Responsive */
     @media screen and (max-width: 768px) {

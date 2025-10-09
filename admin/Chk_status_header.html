@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบจัดการโปรเจคนักศึกษา (Admin)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: "Prompt", sans-serif;
+    }
+    h1 {
+      color: #ff6600;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .btn-orange {
+      background-color: #ff6600;
+      color: #fff;
+    }
+    .btn-orange:hover {
+      background-color: #e65c00;
+      color: #fff;
+    }
+    .table thead {
+      background-color: #ff6600;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container my-5">
+    <h1>ระบบจัดการโปรเจคนักศึกษา (Admin)</h1>
+
+    <div class="table-responsive shadow-sm rounded">
+      <table class="table table-bordered table-hover align-middle">
+        <thead>
+          <tr class="text-center">
+            <th>กลุ่ม</th>
+            <th>ชื่อโปรเจค</th>
+            <th>อาจารย์ที่ปรึกษา</th>
+            <th>กรรมการสอบ 1</th>
+            <th>กรรมการสอบ 2</th>
+            <th>กรรมการสอบ 3</th>
+            <th>วันสอบ</th>
+            <th>เวลาเริ่ม</th>
+            <th>เวลาสิ้นสุด</th>
+            <th>บันทึก</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="text-center">กลุ่ม 1</td>
+            <td>ระบบจัดการร้านอาหาร</td>
+            <td><select name="advisor" class="form-select form-select-sm dropdown"></select></td>
+            <td><select name="committee1" class="form-select form-select-sm dropdown"></select></td>
+            <td><select name="committee2" class="form-select form-select-sm dropdown"></select></td>
+            <td><select name="committee3" class="form-select form-select-sm dropdown"></select></td>
+            <td><input type="date" class="form-control form-control-sm"></td>
+            <td><input type="time" class="form-control form-control-sm"></td>
+            <td><input type="time" class="form-control form-control-sm"></td>
+            <td class="text-center">
+              <button class="btn btn-orange btn-sm">
+                <i class="bi bi-save"></i> บันทึก
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const teacherList = [
+      "รศ.ดร.อนิราช มิ่งขวัญ", "ผศ.อรบุษป์ วุฒิกมลชัย", "ผศ.ดร.บีสุดา ดาวเรือง", "ผศ.ดร.ขนิษฐา นามี",
+      "อ.ดร.กาญจน ณ ศรีธะ", "ผศ.นพดล บูรณ์กุศล", "ผศ.จสต.นพเก้า ทองใบ", "ผศ.ดร.นิติการ นาคเจือทอง",
+      "ผศ.ดร.นัฎฐพันธ์ นาคพงษ์", "ผศ.นิมิต ศรีคำทา", "อ.ดร.พิทย์พิมล ชูรอด", "ผศ.ดร.พาฝัน ดวงไพศาล",
+      "อ.ดร.ประดิษฐ์ พิทักษ์เสถียรกุล", "ผศ.พีระศักดิ์ เสรีกุล", "ผศ.สมชัย เชียงพงศ์พันธุ์",
+      "ผศ.ดร.สุปีติ กุลจันทร์", "ผศ.สิวาลัย จินเจือ", "ผศ.ดร.สุพาภรณ์ ซิ้มเจริญ",
+      "ผศ.ดร.ศรายุทธ ธเนศสกุลวัฒนา", "อ.ดร.ศิรินทรา แว่วศรี", "อ.ดร.วัชรชัย คงศิริวัฒนา",
+      "ผศ.ดร.วันทนี ประจวบศุภกิจ", "รศ.ดร.ยุพิน สรรพคุณ"
+    ];
+
+    document.querySelectorAll('.dropdown').forEach(select => {
+      teacherList.forEach(name => {
+        const option = document.createElement('option');
+        option.textContent = name;
+        select.appendChild(option);
+      });
+    });
+  </script>
+
+</body>
+</html>
