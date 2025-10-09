@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard อาจารย์ - ตรวจสอบโครงงาน</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="w3-sidebar w3-bar-block w3-border-right xsb-sidebar" id="mySidebar">
+    <button onclick="w3_close()" class="w3-bar-item w3-large xsb-close">Close &times;</button>
+    <a href="teacher_dashboard.html" class="w3-bar-item w3-button xsb-item">Dashboard</a>
+    <a href="#" class="w3-bar-item w3-button xsb-item">ตรวจสอบหัวข้อโครงงาน</a>
+    <a href="teacher_progress_review.html" class="w3-bar-item w3-button xsb-item">รายงานความก้าวหน้า นศ.</a>
+  </div>
+
+  <div id="main">
+    <div class="topnav bac-color">
+      <div class="container-fluid d-flex justify-content-between align-items-center">
+        <span class="w3-button w3-xlarge text-white xsb-toggle-btn" onclick="w3_open()">☰</span>
+        <div class="d-flex align-items-center">
+          <a href="../index.html" class="text-white me-2"><i class="bi bi-box-arrow-right NewTop"></i></a>
+          <span class="text-white NewTop">ออกจากระบบ</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="maincontent">
+      <h3 class="text-orange mb-4">รายชื่อโครงงาน</h3>
+
+      <div class="table-responsive">
+        <table class="table table-hover table-bordered">
+          <thead class="bg-orange text-white">
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">ชื่อโครงงาน</th>
+              <th scope="col">จัดการความก้าวหน้า</th>
+              <th scope="col">ดาวน์โหลดเล่ม</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>ระบบจัดการการบ้านออนไลน์</td>
+              <td>
+                <button class="btn btn-success btn-sm me-1">ผ่าน</button>
+                <button class="btn btn-warning btn-sm me-1 text-dark">แก้ไข</button>
+                <button class="btn btn-danger btn-sm">ไม่ผ่าน</button>
+              </td>
+              <td>
+                <a href="../projects/somsak_project.pdf" class="btn btn-orange btn-sm" download>
+                  <i class="bi bi-download"></i> ดาวน์โหลด
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>แอปพลิเคชันช่วยจำคำศัพท์ภาษาอังกฤษ</td>
+              <td>
+                <button class="btn btn-success btn-sm me-1">ผ่าน</button>
+                <button class="btn btn-warning btn-sm me-1 text-dark">แก้ไข</button>
+                <button class="btn btn-danger btn-sm">ไม่ผ่าน</button>
+              </td>
+              <td>
+                <a href="../projects/priyaporn_project.pdf" class="btn btn-orange btn-sm" download>
+                  <i class="bi bi-download"></i> ดาวน์โหลด
+                </a>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>ระบบติดตามพัสดุสำหรับร้านค้าออนไลน์</td>
+              <td>
+                <button class="btn btn-success btn-sm me-1" disabled>ผ่าน</button>
+                <button class="btn btn-warning btn-sm me-1 text-dark" disabled>แก้ไข</button>
+                <button class="btn btn-danger btn-sm" disabled>ไม่ผ่าน</button>
+              </td>
+              <td>
+                <a href="../projects/chatichai_project.pdf" class="btn btn-orange btn-sm" download>
+                  <i class="bi bi-download"></i> ดาวน์โหลด
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function w3_open() {
+      document.getElementById("mySidebar").style.display = "block";
+      if (window.innerWidth > 600) {
+        document.getElementById("main").style.marginLeft = "250px";
+      }
+    }
+    function w3_close() {
+      document.getElementById("mySidebar").style.display = "none";
+      document.getElementById("main").style.marginLeft = "0";
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
